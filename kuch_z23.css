@@ -1,0 +1,27 @@
+p#pogrubienie_kucharz { 
+font-size: 32px;
+color: #8060CA;
+}
+p#pochylona_kucharz {
+font-size: 37pt;
+color: #E4C466;
+}
+p#index_gorny_kucharz {
+font-size: 1,2cm;
+color: #949216;
+}
+p#index_dolny_kucharz {
+font-size: 1,9cm;
+color: rgb(19%,96%,87%);
+}
+p#mono_kucharz {
+font-size: 42px;
+color: #14E266;
+}
+p#powiekszenie_kucharz {
+color: #4E0098;
+}
+p#pomniejszenie_kucharz {
+color: rgb(70%,65%,20%)
+}
+/*  Kucharz Z23_html */ 
